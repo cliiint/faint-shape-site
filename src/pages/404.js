@@ -1,10 +1,11 @@
 import * as React from 'react'
 import Layout from '../components/layout/layout'
+import { Link } from 'gatsby' 
 
 const NotFound = () => {
   return (
     <Layout pageTitle="Not Found">
-      <p>Try the home page or check out some music.</p>
+      <p>Try the <Link to="/">home page</Link> or check out some <Link to="/music">music</Link>.</p>
     </Layout>
   )
 }
