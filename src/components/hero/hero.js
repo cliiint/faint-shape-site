@@ -14,7 +14,7 @@ const Hero = () => {
 
       <div>
         <p>
-          <a href="https://faintshape.bandcamp.com/album/faint-shape" target="_blank">RECORD</a> OUT NOW
+          <a href="https://faintshape.bandcamp.com/album/calling-tangerine" target="_blank">SINGLE</a> OUT NOW
         </p>
       </div>
     </div>
